@@ -1,0 +1,18 @@
+package-as: StatusBarTextExtended
+
+# the addon lives in a subfolder of the repo
+move-folders:
+  StatusBarTextExtended/StatusBarTextExtended: StatusBarTextExtended
+
+# repo files that aren't part of the addon
+ignore:
+  - README.md
+  - CHANGELOG.md
+  - WHATS_NEW.md
+  - pkgmeta.yaml
+  - publish.fish
+  - LICENSE
+
+manual-changelog:
+  filename: WHATS_NEW.md
+  markup-type: markdown

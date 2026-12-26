@@ -1,0 +1,11 @@
+## Interface: 120107, 16001
+## Title: Status Bar Text Extended
+## Notes: More info on the XP and reputation bar text
+## Version: 1.0.0
+## Author: Alniarez
+## OptionalDeps: AlniDev
+## SavedVariables: StatusBarTextExtendedDB
+## IconTexture: Interface\Icons\inv_misc_gear_01
+## Category: User Interface
+
+StatusBarTextExtended.lua
